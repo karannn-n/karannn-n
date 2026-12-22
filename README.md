@@ -2,7 +2,7 @@
 - 👀 I’m interested in coding
 - 🌱 I’m currently learning c++
 - 💞️ I’m looking to collaborate on open source projects and data structures and algos
-- 📫 You can mail me at karanworkspace@gmail.com
+- 📫 You can mail me at karanchoudharyksc@gmail.com
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I'm a baller
 
