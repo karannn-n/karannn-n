@@ -1,12 +1,14 @@
-- 👋 Hi, I’m @karannn-n
-- 👀 I’m interested in coding
-- 🌱 I’m currently learning c++
-- 💞️ I’m looking to collaborate on open source projects and data structures and algos
-- 📫 You can mail me at karanchoudharyksc@gmail.com
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I'm a baller
+I'm a developer who enjoys exploring unfamiliar technologies,
+building meaningful products, and figuring out how things work.
 
-<!---
-karannn-n/karannn-n is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+My interests span software engineering, artificial intelligence,
+product design, and cinematic storytelling.
+
+I believe the best way to learn something is to build something with it.
+
+- 🚀 Building real-world applications and AI-powered solutions.
+- 🧠 Exploring machine learning, automation, and intelligent systems.
+- ☁️ Learning scalable backend architecture and cloud infrastructure.
+- 🎬 Experimenting with AI-driven filmmaking and 3D animation.
+- 🤝 Open to interesting collaborations and open-source contributions.
+- 🏀 A baller when I'm away from the keyboard.
